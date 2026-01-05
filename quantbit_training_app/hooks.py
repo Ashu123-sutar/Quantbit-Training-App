@@ -1,7 +1,7 @@
 app_name = "quantbit_training_app"
 app_title = "Quantbit Training App"
-app_publisher = "Asmita"
-app_description = "It is a Quantbit Training App."
+app_publisher = "Asmita Sutar"
+app_description = "It is a quantbit training app"
 app_email = "contact@erpdata.in"
 app_license = "mit"
 

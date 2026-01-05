@@ -1,6 +1,6 @@
 ### Quantbit Training App
 
-It is a Quantbit Training App.
+It is a quantbit training app
 
 ### Installation
 

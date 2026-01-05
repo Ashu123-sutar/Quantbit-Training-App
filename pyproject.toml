@@ -1,9 +1,9 @@
 [project]
 name = "quantbit_training_app"
 authors = [
-    { name = "Asmita", email = "contact@erpdata.in"}
+    { name = "Asmita Sutar", email = "contact@erpdata.in"}
 ]
-description = "It is a Quantbit Training App."
+description = "It is a quantbit training app"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]
