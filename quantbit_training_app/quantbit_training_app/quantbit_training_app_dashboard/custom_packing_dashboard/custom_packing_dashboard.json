@@ -1,0 +1,87 @@
+{
+ "cards": [
+  {
+   "card": "Custom Card"
+  },
+  {
+   "card": "Custom Card"
+  },
+  {
+   "card": "Custom Card"
+  },
+  {
+   "card": "Custom Card"
+  },
+  {
+   "card": "Custom Card"
+  },
+  {
+   "card": "Custom Card"
+  },
+  {
+   "card": "Custom Card"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Custom Chart One",
+   "width": "Half"
+  },
+  {
+   "chart": "Custom Chart",
+   "width": "Half"
+  },
+  {
+   "chart": "Custom Chart",
+   "width": "Half"
+  },
+  {
+   "chart": "Custom Chart One",
+   "width": "Half"
+  },
+  {
+   "chart": "Custom Chart One",
+   "width": "Half"
+  },
+  {
+   "chart": "Custom Chart One",
+   "width": "Half"
+  },
+  {
+   "chart": "Chart two",
+   "width": "Half"
+  },
+  {
+   "chart": "Chart two",
+   "width": "Half"
+  },
+  {
+   "chart": "Custom Chart One",
+   "width": "Half"
+  },
+  {
+   "chart": "Custom Chart One",
+   "width": "Half"
+  },
+  {
+   "chart": "Custom Chart One",
+   "width": "Half"
+  },
+  {
+   "chart": "Custom Chart One",
+   "width": "Half"
+  }
+ ],
+ "creation": "2026-01-10 14:44:13.111804",
+ "dashboard_name": "Custom Packing Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 1,
+ "is_standard": 1,
+ "modified": "2026-01-10 17:08:05.300745",
+ "modified_by": "Administrator",
+ "module": "Quantbit Training App",
+ "name": "Custom Packing Dashboard",
+ "owner": "Administrator"
+}
